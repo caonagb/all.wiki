@@ -4,20 +4,23 @@
 ### [点击下载edge浏览器](https://www.microsoft.com/zh-cn/edge/download)
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
-### 脱裤吧地址发布页
-### 【地址1】：https://tuokuba81.buzz
+### 淫窝地址发布页
+### 【地址1】：https://yinwo.buzz
 
-### 91会所地址发布页
-### 【地址1】：https://91huisuo.buzz
+### 十八禁区地址发布页
+### 【地址1】：https://shibajinqu.buzz
 
-### 女仆公馆地址发布页
-### 【地址1】：https://nvpugg60.buzz
+### 男人社区地址发布页
+### 【地址1】：https://nanrenshequ.buzz
 
-### 男人藏精阁地址发布页
-### 【地址1】：https://nanrencjg5.buzz
+### 狼友福利地址发布页
+### 【地址1】：https://langyoufl.xyz
 
-### 超级福利社区地址发布页
-### 【地址1】：https://chaojifuli9.buzz
+### 萝莉社区地址发布页
+### 【地址1】：https://luolishequ2.buz
+
+### 宅男仓库地址发布页
+### 【地址1】：https://zhainancangku.buz
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
