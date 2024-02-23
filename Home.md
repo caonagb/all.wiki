@@ -17,10 +17,10 @@
 ### 【地址1】：https://langyoufl.xyz
 
 ### 萝莉社区地址发布页
-### 【地址1】：https://luolishequ2.buz
+### 【地址1】：https://luolishequ2.buzz
 
 ### 宅男仓库地址发布页
-### 【地址1】：https://zhainancangku.buz
+### 【地址1】：https://zhainancangku.buzz
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
