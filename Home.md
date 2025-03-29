@@ -5,25 +5,25 @@
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
 ### 淫窝地址发布页
-### 【地址1】：https://yaibncwdo.buzz
+### 【地址1】：https://y1h2k3y68.click/youde
 
 ### 十八禁区地址发布页
-### 【地址1】：https://sahbicbdaejifnqgu.buzz
+### 【地址1】：https://nishitoba.buzz/haode
 
 ### 萝莉社区地址发布页
-### 【地址1】：https://luolishequ23.buzz
+### 【地址1】：https://luolishequ28.buzz/lihai
 
 ### 狼友福利地址发布页
-### 【地址1】：https://langyoufl29.buzz
+### 【地址1】：https://langyoufl33.buzz/youyi
 
 ### 秘密视频地址发布页
-### 【地址1】：https://mimishiping73.buzz
+### 【地址1】：https://mimishiping76.buzz/mmok
 
 ### 男人社区地址发布页
-### 【地址1】：https://nanrenshequ81.buzz
+### 【地址1】：https://nanrenshequ89.click/shebao
 
 ### 吃瓜曝料网地址发布页
-### 【地址1】：https://wohejiule.buzz
+### 【地址1】：https://seablecd.buzz/jiuba
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
