@@ -4,26 +4,32 @@
 ### [点击下载edge浏览器](https://www.microsoft.com/zh-cn/edge/download)
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
+### 男人社区地址发布页
+### 【地址1】：<a href="https://nanrenshequ89.click/shebao" target="_blank">https://nanrenshequ89.click/shebao</a>
+
 ### 淫窝地址发布页
-### 【地址1】：https://y1h2k3y68.click/youde
+### 【地址1】：<a href="https://y1h2k3y68.click/youde" target="_blank">https://y1h2k3y68.click/youde</a>
 
 ### 十八禁区地址发布页
-### 【地址1】：https://nishitoba.buzz/haode
+### 【地址1】：<a href="https://nishitoba.buzz/haode" target="_blank">https://nishitoba.buzz/haode</a>
 
 ### 萝莉社区地址发布页
-### 【地址1】：https://luolishequ28.buzz/lihai
+### 【地址1】：<a href="https://luolishequ28.buzz/lihai" target="_blank">https://luolishequ28.buzz/lihai</a>
 
 ### 狼友福利地址发布页
-### 【地址1】：https://langyoufl33.buzz/youyi
+### 【地址1】：<a href="https://langyoufl33.buzz/youyi" target="_blank">https://langyoufl33.buzz/youyi</a>
 
 ### 秘密视频地址发布页
-### 【地址1】：https://mimishiping76.buzz/mmok
-
-### 男人社区地址发布页
-### 【地址1】：https://nanrenshequ89.click/shebao
+### 【地址1】：<a href="https://mimishiping76.buzz/mmok" target="_blank">https://mimishiping76.buzz/mmok</a>
 
 ### 吃瓜曝料网地址发布页
-### 【地址1】：https://seablecd.buzz/jiuba
+### 【地址1】：<a href="https://seablecd.buzz/jiuba" target="_blank">https://seablecd.buzz/jiuba</a>
+
+### 精品阁地址发布页
+### 【地址1】：<a href="https://jingpinge56.buzz/haopin" target="_blank">https://jingpinge56.buzz/haopin</a>
+
+### 蜜汁TV地址发布页
+### 【地址1】：<a href="https://mizhitv19.click/haoshu" target="_blank">https://mizhitv19.click/haoshu</a>
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
