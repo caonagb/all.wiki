@@ -23,7 +23,7 @@
 ### 【地址1】：<a href="https://mimishiping76.buzz/mmok" target="_blank">https://mimishiping76.buzz/mmok</a>
 
 ### 吃瓜曝料网地址发布页
-### 【地址1】：<a href="https://seablecd.buzz/jiuba" target="_blank">https://seablecd.buzz/jiuba</a>
+### 【地址1】：<a href="https://seed16gabu12.buzz/jiuba" target="_blank">https://seed16gabu12.buzz/jiuba</a>
 
 ### 精品阁地址发布页
 ### 【地址1】：<a href="https://jingpinge56.buzz/haopin" target="_blank">https://jingpinge56.buzz/haopin</a>
