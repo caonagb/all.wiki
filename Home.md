@@ -11,19 +11,19 @@
 ### 【地址1】：<a href="https://y1h2k3y68.click/youde" target="_blank">https://y1h2k3y68.click/youde</a>
 
 ### 十八禁区地址发布页
-### 【地址1】：<a href="https://nishitoba.buzz/haode" target="_blank">https://nishitoba.buzz/haode</a>
+### 【地址1】：<a href="https://nishitoba.click/haode" target="_blank">https://nishitoba.click/haode</a>
 
 ### 萝莉社区地址发布页
 ### 【地址1】：<a href="https://luolishequ28.buzz/lihai" target="_blank">https://luolishequ28.buzz/lihai</a>
 
 ### 狼友福利地址发布页
-### 【地址1】：<a href="https://langyoufl33.buzz/youyi" target="_blank">https://langyoufl33.buzz/youyi</a>
+### 【地址1】：<a href="https://langyoufl33.click/youyi" target="_blank">https://langyoufl33.click/youyi</a>
 
 ### 秘密视频地址发布页
-### 【地址1】：<a href="https://mimishiping76.buzz/mmok" target="_blank">https://mimishiping76.buzz/mmok</a>
+### 【地址1】：<a href="https://mimishiping76.click/mmok" target="_blank">https://mimishiping76.click/mmok</a>
 
 ### 吃瓜曝料网地址发布页
-### 【地址1】：<a href="https://seed16gabu12.buzz/jiuba" target="_blank">https://seed16gabu12.buzz/jiuba</a>
+### 【地址1】：<a href="https://seed16gabu12.click/jiuba" target="_blank">https://seed16gabu12.click/jiuba</a>
 
 ### 精品阁地址发布页
 ### 【地址1】：<a href="https://jingpinge56.buzz/haopin" target="_blank">https://jingpinge56.buzz/haopin</a>
