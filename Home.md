@@ -14,7 +14,7 @@
 ### 【地址1】：<a href="https://nishitoba.click/haode" target="_blank">https://nishitoba.click/haode</a>
 
 ### 萝莉社区地址发布页
-### 【地址1】：<a href="https://luolishequ28.buzz/lihai" target="_blank">https://luolishequ28.buzz/lihai</a>
+### 【地址1】：<a href="https://luolishequ28.click/lihai" target="_blank">https://luolishequ28.click/lihai</a>
 
 ### 狼友福利地址发布页
 ### 【地址1】：<a href="https://langyoufl33.click/youyi" target="_blank">https://langyoufl33.click/youyi</a>
