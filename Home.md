@@ -26,7 +26,7 @@
 ### 【地址1】：<a href="https://seed16gabu12.click/jiuba" target="_blank">https://seed16gabu12.click/jiuba</a>
 
 ### 精品阁地址发布页
-### 【地址1】：<a href="https://jingpinge56.buzz/haopin" target="_blank">https://jingpinge56.buzz/haopin</a>
+### 【地址1】：<a href="https://jin6gp5inge56.click/haopin" target="_blank">https://jin6gp5inge56.click/haopin</a>
 
 ### 蜜汁TV地址发布页
 ### 【地址1】：<a href="https://mizhitv19.click/haoshu" target="_blank">https://mizhitv19.click/haoshu</a>
